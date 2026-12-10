@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/wvs2-core"]
+resolver = "2"
